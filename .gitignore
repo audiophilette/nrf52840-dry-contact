@@ -1,0 +1,88 @@
+
+# Zephyr build directories
+/build/
+/build-*/
+/build_*/
+/out/
+/dist/
+
+# Compiled firmware and binaries
+*.uf2
+*.hex
+*.elf
+*.bin
+*.map
+*.lst
+*.o
+*.obj
+*.a
+*.so
+*.d
+*.su
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+CMakeUserPresets.json
+
+# Ninja
+.ninja_deps
+.ninja_log
+build.ninja
+rules.ninja
+
+# Zephyr generated files
+.config
+.config.old
+zephyr.dts
+zephyr.dts.pre
+autoconf.h
+devicetree_generated.h
+
+# Python
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# West workspace metadata
+.west/
+
+# IDE and editor files
+.vscode/
+.idea/
+.cache/
+.clangd/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Debugging and test output
+*.log
+*.trace
+*.dump
+*.pcap
+*.pcapng
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+secrets.conf
+local.conf
+
+# Factory firmware backup
+factory-backup.uf2
+
